@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="ur">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Equilibrium Champion</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Login Screen -->
+    <div id="login-screen" class="screen">
+        <div class="form-container">
+            <header class="app-header">
+                <h1>SHAHEEN COACHING CENTER</h1>
+                <p class="header-subtitle">WhatsApp: +92 313 868 2068</p>
+            </header>
+            <main class="login-main">
+                <h2 class="urdu-title">معلومات درج کریں</h2>
+                
+                <label for="name" class="urdu-label">:آپ کا نام (Your Name)</label>
+                <input type="text" id="name" class="input-field">
+
+                <label for="phone" class="urdu-label">:فون نمبر (Phone Number)</label>
+                <input type="text" id="phone" class="input-field">
+
+                <button id="start-quiz-btn" class="start-button">
+                    کوئز شروع کریں (Start Quiz)
+                </button>
+            </main>
+        </div>
+    </div>
+
+    <!-- Quiz Screen -->
+    <div id="quiz-screen" class="screen" style="display: none;">
+        <header class="quiz-header">
+            <div class="header-content">
+                <span id="welcome-user"></span>
+                <h2 class="quiz-title-urdu">Chemical Equilibrium - کیمیکل ایکویلیبریم</h2>
+                <button id="view-record-btn" class="view-record-button">View Record</button>
+            </div>
+        </header>
+        <main class="quiz-main">
+            <div class="status-bar">
+                <span id="progress-label"></span>
+                <span id="score-label"></span>
+            </div>
+            <div class="question-container">
+                <p id="question-eng" class="question-eng"></p>
+                <p id="question-urdu" class="question-urdu"></p>
+            </div>
+            <div id="options-container" class="options-container"></div>
+            <div id="feedback-label" class="feedback-label"></div>
+        </main>
+    </div>
+    
+    <!-- Player Record Modal -->
+    <div id="record-modal" class="modal">
+        <div class="modal-content">
+            <span class="close-btn">×</span>
+            <h2 class="record-title">--- Player Record ---</h2>
+            <p>Player Name: <span id="record-name"></span></p>
+            <p>Phone Number: <span id="record-phone"></span></p>
+            <p>Questions Attempted: <span id="record-attempted"></span></p>
+            <p class="correct">Correct Answers: <span id="record-correct"></span></p>
+            <p class="wrong">Incorrect Answers: <span id="record-incorrect"></span></p>
+            <p>Current Score: <span id="record-score"></span></p>
+            <p class="percentage">Percentage Score: <span id="record-percentage"></span></p>
+            <button id="print-record-btn" class="print-button">Print Record</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
